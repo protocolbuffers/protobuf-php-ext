@@ -1,5 +1,5 @@
 // Protocol Buffers - Google's data interchange format
-// Copyright 2022 Google Inc.  All rights reserved.
+// Copyright 2022 Google LLC
 // https://developers.google.com/protocol-buffers/
 //
 // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
